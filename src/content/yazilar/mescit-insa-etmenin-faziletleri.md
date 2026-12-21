@@ -2,7 +2,7 @@
 baslik: Mescit İnşa Etmenin Faziletleri
 ozet: Allah’ın mescidlerini Allah’a ve ahirete gününe iman eden, namazı kılan, zekâtı veren ve sadece Allah’tan korkan kimseler inşa ederler. Onların doğru yolda oldukları umulur (9.Tevbe Suresi.17-18)
 tarih: 2026-12-21
-tur: Başyazı
+tur: Deneme
 kategori: ''
 alinti: ''
 alintiKaynak: ''
