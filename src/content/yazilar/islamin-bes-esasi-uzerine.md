@@ -1,7 +1,7 @@
 ---
 baslik: İslam'ın Beş Esası Üzerine
 ozet: Meşhur hadisten hareketle şehâdet, namaz, zekât, hac ve orucun anlamı; bu ibadetlerin bireysel ve toplumsal boyutları ve günümüzde temel ibadetlere yöneltilen eleştiriler üzerine bir değerlendirme.
-tarih: ''
+tarih: 2026-12-21
 tur: Başyazı
 kategori: İbadetler
 alinti: İslam beş esas üzerine kurulmuştur.
