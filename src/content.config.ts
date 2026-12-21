@@ -10,7 +10,8 @@ const yazilar = defineCollection({
   schema: z.object({
     baslik: z.string(),
     ozet: z.string().default(''),
-    tarih: z.coerce.date().optional(),
+    // Panel, boş bırakılan tarihi '' olarak yazar; bunu “tarih yok” say
+    tarih: z.preprocess((v) => (v === '' || v === null ? undefined : v), z.coerce.date().optional()),
     tur: z.string().default('Başyazı'),
     kategori: z.string().default(''),
     alinti: z.string().optional(),
@@ -73,7 +74,8 @@ const videolar = defineCollection({
     youtube: z.string(),
     seri: z.string().default(''),
     aciklama: z.string().default(''),
-    tarih: z.coerce.date().optional(),
+    // Panel, boş bırakılan tarihi '' olarak yazar; bunu “tarih yok” say
+    tarih: z.preprocess((v) => (v === '' || v === null ? undefined : v), z.coerce.date().optional()),
     sira,
     yayinda,
   }),

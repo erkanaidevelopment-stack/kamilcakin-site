@@ -322,7 +322,7 @@ a.alan:hover { color: inherit; transform: translateY(-4px); box-shadow: 0 24px 4
 .ilerleme div { height: 100%; width: 0; background: #B8912F; }
 .okuma aside .dugme { width: 100%; }
 .metin { flex: 999 1 560px; min-width: 0; max-width: 700px; font-family: var(--serif-metin); font-size: 20px; line-height: 1.8; color: #2A251D; }
-.metin > p:first-of-type::first-letter { float: left; font-family: var(--serif-baslik); font-size: 88px; line-height: .8; padding: 10px 12px 0 0; color: var(--altin-yazi); font-weight: 600; }
+.metin > p:first-of-type:not(.arapca)::first-letter { float: left; font-family: var(--serif-baslik); font-size: 88px; line-height: .8; padding: 10px 12px 0 0; color: var(--altin-yazi); font-weight: 600; }
 .metin p { margin: 0 0 26px; }
 .metin h2 { margin: 44px 0 16px; font-family: var(--serif-baslik); font-size: 38px; font-weight: 600; line-height: 1.15; color: var(--metin); }
 .metin h3 { margin: 32px 0 12px; font-family: var(--serif-baslik); font-size: 30px; font-weight: 600; }
@@ -359,3 +359,12 @@ a.alan:hover { color: inherit; transform: translateY(-4px); box-shadow: 0 24px 4
 .js [data-belir] { opacity: 0; transform: translateY(28px); }
 @media (prefers-reduced-motion: reduce) { .js [data-belir] { opacity: 1; transform: none; } }
 .belir-hazir [data-belir] { opacity: 1; transform: none; }
+
+/* Açılış öğeleri: animasyon kodu yüklenene kadar gizli kalır (parlamayı önler) */
+.js [data-giris], .js [data-sahne] { opacity: 0; }
+.belir-hazir [data-giris], .belir-hazir [data-sahne] { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .js [data-giris], .js [data-sahne] { opacity: 1; } }
+
+/* Yazılardaki Arapça metin (src/lib/arapca.mjs işaretler) */
+.metin .arapca { font-family: var(--arapca); font-size: clamp(25px, 3.4vw, 30px); line-height: 2.15; text-align: center; color: var(--metin); margin: 32px 0; font-style: normal; }
+.metin .arapca-ic { font-family: var(--arapca); font-size: 1.15em; line-height: 1; }

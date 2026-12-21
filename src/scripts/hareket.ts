@@ -71,12 +71,14 @@ if (azHareket) {
 
   // Üst bölüm: başlık öğeleri sırayla belirir
   const giris = gsap.utils.toArray<HTMLElement>('[data-giris]');
-  if (giris.length) {
+  // Kod geç yüklendiyse öğeler zaten görünür; yeniden gizleyip parlatma
+  const gecKaldi = kok.classList.contains('belir-hazir');
+  if (giris.length && !gecKaldi) {
     gsap.fromTo(giris, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 1.1, ease: 'power3.out', stagger: 0.12, delay: 0.15 });
   }
   const sahne = document.querySelector<HTMLElement>('[data-sahne]');
   if (sahne) {
-    gsap.fromTo(sahne, { scale: 1.08, opacity: 0 }, { scale: 1, opacity: 1, duration: 2.2, ease: 'power2.out' });
+    if (!gecKaldi) gsap.fromTo(sahne, { scale: 1.08, opacity: 0 }, { scale: 1, opacity: 1, duration: 2.2, ease: 'power2.out' });
     gsap.to(sahne, { yPercent: 6, ease: 'none', scrollTrigger: { trigger: sahne.parentElement, start: 'top top', end: 'bottom top', scrub: true } });
   }
 
