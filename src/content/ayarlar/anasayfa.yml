@@ -1,20 +1,19 @@
 ustBaslik: Hadis · Gelenek · Modern Dönem
 slogan: Hadisi anlamak, *geleneği bugüne* taşımak
-aciklama: Otuz beş yılı aşkın akademik birikim; makaleler, denemeler ve videolarla hem araştırmacılar hem de meraklı okurlar için tek çatı altında.
+aciklama: Kırk yılı aşkın akademik birikim; makaleler, denemeler ve videolarla hem araştırmacılar hem de meraklı okurlar için tek çatı altında.
 gorsel: /uploads/hero-kutuphane.jpg
 gorselAciklamasi: Prof. Dr. Kamil Çakın, pencereden süzülen altın ışık altında, ciltli eserlerle dolu bir kütüphanede kitap okurken
 istatistikler:
-  - sayi: 35+
+  - sayi: 40+
     etiket: yıllık akademik hayat
-  - sayi: 150+
-    etiket: makale
-  - sayi: 12+
-    etiket: kitap
+  - sayi: 20+
+    etiket: Makale
 bolumler:
   - bolum: son-yazi
     gorunur: true
     ustBaslik: Son yazı
     baslik: Kaleme alınan son düşünceler
+    aciklama: ''
   - bolum: alanlar
     gorunur: true
     ustBaslik: Araştırma alanları
@@ -24,6 +23,7 @@ bolumler:
     gorunur: true
     ustBaslik: Akademik yayınlar
     baslik: Hakemli makaleler ve bölümler
+    aciklama: ''
   - bolum: klasikler
     gorunur: true
     ustBaslik: Klasik kaynaklar
@@ -33,10 +33,12 @@ bolumler:
     gorunur: true
     ustBaslik: Kitaplar
     baslik: Prof. Dr. Kamil Çakın'ın kitapları
+    aciklama: ''
   - bolum: videolar
     gorunur: true
     ustBaslik: Videolar
     baslik: İzle, oku, derinleş
+    aciklama: ''
   - bolum: sorular
     gorunur: true
     ustBaslik: Soru-Cevap
@@ -45,6 +47,8 @@ bolumler:
   - bolum: hakkinda
     gorunur: true
     ustBaslik: Hakkında
+    baslik: ''
+    aciklama: ''
   - bolum: bulten
     gorunur: true
     ustBaslik: Bülten
