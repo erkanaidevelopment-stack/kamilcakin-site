@@ -8,6 +8,8 @@ istatistikler:
     etiket: yıllık akademik hayat
   - sayi: 20+
     etiket: Makale
+  - sayi: '4'
+    etiket: Kitap
 bolumler:
   - bolum: son-yazi
     gorunur: true
